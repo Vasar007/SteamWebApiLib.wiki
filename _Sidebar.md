@@ -1,0 +1,8 @@
+- **[[Home]]**
+- **Performance Optimization and Bug Hunting**
+  - [[Performance-Optimization-and-Bug-Hunting]]
+  - [[Performance-Optimization-and-Bug-Hunting-Run-Report]]
+  - 2026-12-15
+    - [[Performance-JSON-Readers]]
+    - [[Bug-Hunting-Store-Prices]]
+    - [[Bug-Hunting-Catalog-and-Retries]]
