@@ -44,7 +44,12 @@ The two experiments use different inputs. Their scores describe those inputs onl
 An absent `initial` still maps to zero. A separate `individual` amount can differ from the original price.
 A test with an initial price of 19 and an individual amount of 20 preserved both values.
 No live response in the study established that Steam omits the initial amount for a paid game.
-A replacement rule needs an example for the specific endpoint.
+On December 19, a test of the published 2.0.0 package used seven local responses for each of the app and package endpoints.
+One pair of responses differed only in `initial`. One omitted the field and the other set it to zero.
+For a final amount of 1,425 cents, the client returned an original price of zero and a final price of 14.25 in both cases.
+The reader rejected a null `initial`. It also rejected a missing final amount and accepted an explicit zero for a full discount.
+
+[Issue 48](https://github.com/Vasar007/SteamWebApiLib/issues/48) asks for a documented rule or an anonymized response for each endpoint before a change to the contract.
 
 [PR 15](https://github.com/Vasar007/SteamWebApiLib/pull/15) contains the converter change. [PR 21](https://github.com/Vasar007/SteamWebApiLib/pull/21) and [PR 35](https://github.com/Vasar007/SteamWebApiLib/pull/35) separate the case data and culture setup from the assertions.
 See the [run report](https://github.com/Vasar007/SteamWebApiLib/wiki/Performance-Optimization-and-Bug-Hunting-Run-Report#run-of-2026-12-15) for the package and test boundaries.

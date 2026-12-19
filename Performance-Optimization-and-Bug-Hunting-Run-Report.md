@@ -53,4 +53,9 @@ All 406 individual runs selected exactly one passing test.
 
 The historical test project targeted .NET Core 2.2. The audit says nothing about runtime support.
 [PR 40](https://github.com/Vasar007/SteamWebApiLib/pull/40) moved the library to .NET 10. [PR 41](https://github.com/Vasar007/SteamWebApiLib/pull/41) added the transport and category changes.
-Use the [current source](https://github.com/Vasar007/SteamWebApiLib) for build instructions and the [package history](https://www.nuget.org/packages/SteamWebApiLib) for published versions.
+The [2.0.0 release](https://github.com/Vasar007/SteamWebApiLib/releases/tag/v2.0.0) shipped these changes on December 17.
+The [release workflow](https://github.com/Vasar007/SteamWebApiLib/actions/runs/50169296656) published the library and symbols.
+A clean .NET 10 consumer restored [2.0.0 from NuGet](https://www.nuget.org/packages/SteamWebApiLib/2.0.0) and read two local pages in order.
+
+[Issue 48](https://github.com/Vasar007/SteamWebApiLib/issues/48) tracks one remaining price question.
+The [price study](https://github.com/Vasar007/SteamWebApiLib/wiki/Bug-Hunting-Store-Prices#limits) explains which results come from synthetic responses.
