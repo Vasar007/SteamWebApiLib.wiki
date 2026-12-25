@@ -16,17 +16,17 @@ The label **Observed** marks what we saw in live responses on the given date. St
 
 ## Services
 
-| Data | Address | Documentation | Key |
-| --- | --- | --- | --- |
-| Catalog of apps | `api.steampowered.com/IStoreService/GetAppList` | [IStoreService][store-service] | Required |
-| Reviews | `api.steampowered.com/IUserReviewsService/GetAppReviews` | [IUserReviewsService][reviews] | Optional |
-| News | `api.steampowered.com/ISteamNews/GetNewsForApp` | [ISteamNews][news] | None |
-| App details | `store.steampowered.com/api/appdetails` | None | None |
-| Package details | `store.steampowered.com/api/packagedetails` | None | None |
-| Featured items | `store.steampowered.com/api/featured` | None | None |
-| Featured categories | `store.steampowered.com/api/featuredcategories` | None | None |
+| Data | Address | Key |
+| --- | --- | --- |
+| Catalog of apps | `api.steampowered.com/IStoreService/GetAppList` | Required |
+| Reviews | `api.steampowered.com/IUserReviewsService/GetAppReviews` | Optional |
+| News | `api.steampowered.com/ISteamNews/GetNewsForApp` | None |
+| App details | `store.steampowered.com/api/appdetails` | None |
+| Package details | `store.steampowered.com/api/packagedetails` | None |
+| Featured items | `store.steampowered.com/api/featured` | None |
+| Featured categories | `store.steampowered.com/api/featuredcategories` | None |
 
-The first three belong to the Steam Web API. The [overview][overview] explains its addresses and formats.
+The first three belong to the Steam Web API. The [developer guide](https://github.com/Vasar007/SteamWebApiLib/blob/master/Docs/SteamWebApiLib%20-%20Steam%20API.md) links the official page of each service.
 Publishers of games also have a separate server, `partner.steam-api.com`. The library does not use it.
 
 The last four belong to the store website. The [Web API reference][reference] does not list them, so Steam can change them without notice.
@@ -124,7 +124,6 @@ The documentation shows the publisher server for this call. The library uses `ap
 [old-reviews]: https://partner.steamgames.com/doc/store/getreviews
 [news]: https://partner.steamgames.com/doc/webapi/ISteamNews
 [steam-apps]: https://partner.steamgames.com/doc/webapi/ISteamApps
-[overview]: https://partner.steamgames.com/doc/webapi_overview
 [reference]: https://partner.steamgames.com/doc/webapi
 [auth]: https://partner.steamgames.com/doc/webapi_overview/auth
 [responses]: https://partner.steamgames.com/doc/webapi_overview/responses
