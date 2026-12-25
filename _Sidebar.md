@@ -1,7 +1,11 @@
 - **[[Home]]**
+- **Steam**
+  - [[Working-with-Steam]]
 - **Performance Optimization and Bug Hunting**
   - [[Performance-Optimization-and-Bug-Hunting]]
   - [[Performance-Optimization-and-Bug-Hunting-Run-Report]]
+  - 2026-12-22
+    - [[Performance-Responses-and-Catalog-Pages]]
   - 2026-12-15
     - [[Performance-JSON-Readers]]
     - [[Bug-Hunting-Store-Prices]]

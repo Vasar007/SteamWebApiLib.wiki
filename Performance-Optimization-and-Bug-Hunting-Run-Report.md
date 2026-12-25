@@ -1,8 +1,31 @@
 # Performance Optimization and Bug Hunting Run Report
 
 The review reproduced price conversion errors, replaced the retired catalog call and measured the cost of reading JSON.
+The [run of December 22](#run-of-2026-12-22) prepared version 2.1.0.
 The [run of December 15](#run-of-2026-12-15) includes a second pass on test names, fixtures and the guide.
 [[Performance-Optimization-and-Bug-Hunting]] lists the individual studies.
+
+## Run of 2026-12-22
+
+The run compared the library with the current Steam services and led to version 2.1.0.
+It started from [53d074e](https://github.com/Vasar007/SteamWebApiLib/commit/53d074e8b093c8fbd2b53f36412786799f1af2cf), which has the same library code as 2.0.0.
+
+| Finding | Result | Pull requests |
+| --- | --- | --- |
+| Steam retired the review address | The client uses the current review service and reads one page or all pages. A page without data is an error. | [PR 91](https://github.com/Vasar007/SteamWebApiLib/pull/91), [PR 99](https://github.com/Vasar007/SteamWebApiLib/pull/99) |
+| Texts that look like dates changed their format | The client fills the models directly and keeps the texts. | [PR 92](https://github.com/Vasar007/SteamWebApiLib/pull/92) |
+| One odd age or counter failed the whole response | The client reads `17+` as 17 and a count that is too large as zero. | [PR 97](https://github.com/Vasar007/SteamWebApiLib/pull/97) |
+| A server error with a broken body was not repeated | The client looks at the status first. A blocked UI thread no longer stops the client from finishing a call. | [PR 98](https://github.com/Vasar007/SteamWebApiLib/pull/98) |
+| Saving some models to JSON failed | Controller support and discount dates can be saved. | [PR 89](https://github.com/Vasar007/SteamWebApiLib/pull/89) |
+| Large responses cost time and memory | See [the study](https://github.com/Vasar007/SteamWebApiLib/wiki/Performance-Responses-and-Catalog-Pages). | [PR 84](https://github.com/Vasar007/SteamWebApiLib/pull/84), [PR 92](https://github.com/Vasar007/SteamWebApiLib/pull/92), [PR 100](https://github.com/Vasar007/SteamWebApiLib/pull/100), [PR 103](https://github.com/Vasar007/SteamWebApiLib/pull/103) |
+
+The [upgrade guide](https://github.com/Vasar007/SteamWebApiLib/blob/master/Docs/SteamWebApiLib%20-%20Upgrading.md#from-200-to-210) lists the results that are different for a caller.
+
+On December 24, the new review call read all 179 reviews of one day from the live service without a key.
+No request used a real key, so the larger catalog page is tested only with local responses.
+
+Open questions: a [copy of each response body](https://github.com/Vasar007/SteamWebApiLib/issues/82) raises the memory of the first catalog load.
+[Issue 48](https://github.com/Vasar007/SteamWebApiLib/issues/48) still asks how Steam marks a missing original price.
 
 ## Run of 2026-12-15
 

@@ -11,6 +11,12 @@ The date is the start of the run. The wiki repository keeps its studies under `p
 | --- | --- | --- |
 | All runs | Findings, changes, measurements and open questions for SteamWebApiLib. | [[Performance-Optimization-and-Bug-Hunting-Run-Report]] |
 
+## 2026-12-22
+
+| Source | Result | Page |
+| --- | --- | --- |
+| 2.0.0 and 2.1.0 | Reviews and featured items take about half the time. The catalog needs 5 requests instead of 21. The first catalog load needs more memory. | [[Performance-Responses-and-Catalog-Pages]] |
+
 ## 2026-12-15
 
 | Source | Result | Page |
