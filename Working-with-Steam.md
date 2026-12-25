@@ -76,7 +76,7 @@ There is no documentation, so all points here are **Observed** on December 22, 2
 - `cc` selects the country and `l` the language. Set the country if you compare prices, because Steam otherwise chooses it.
 - Prices are whole numbers in cents. A price without a discount has the same initial and final amount.
 - App details list the videos as DASH and HLS streams. The older WebM links were missing.
-- Details of an app can lack any field. The library treats all of them as optional.
+- Details of an app can lack any field. The library needs only the app ID, and the final amount if the app has a price.
 
 The study of [store prices](https://github.com/Vasar007/SteamWebApiLib/wiki/Bug-Hunting-Store-Prices) explains free apps, full discounts and missing amounts.
 
