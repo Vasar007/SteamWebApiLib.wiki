@@ -51,7 +51,7 @@ A publisher key is for companies that sell games on Steam. It gives access to pr
 
 - The [terms of use][terms] allow 100,000 calls to the Steam Web API per day.
 - Steam answers HTTP [429][responses] if you send too many requests. Wait before the next call.
-- After requests that fail with HTTP 403, Steam sets [strict limits][overview] for the IP address. If a key does not work, stop and correct it.
+- For a key that is not valid, Steam answers HTTP [401 or 403][responses]. A repeat does not help. Correct the key first.
 - Review requests without a key of the app share a [lower limit][reviews]. The documentation gives no number.
 - We found no published limit for the store addresses.
 

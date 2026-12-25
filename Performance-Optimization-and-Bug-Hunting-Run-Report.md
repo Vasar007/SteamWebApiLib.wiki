@@ -12,7 +12,7 @@ It started from [53d074e](https://github.com/Vasar007/SteamWebApiLib/commit/53d0
 
 | Finding | Result | Pull requests |
 | --- | --- | --- |
-| Steam retired the review address | The client uses the current review service and reads one page or all pages. A page without data is an error. | [PR 91](https://github.com/Vasar007/SteamWebApiLib/pull/91), [PR 99](https://github.com/Vasar007/SteamWebApiLib/pull/99) |
+| Steam retired the review address | The client uses the current review service. Each call returns one page and a cursor for the next one. A page without data is an error. | [PR 91](https://github.com/Vasar007/SteamWebApiLib/pull/91), [PR 99](https://github.com/Vasar007/SteamWebApiLib/pull/99) |
 | Texts that look like dates changed their format | The client fills the models directly and keeps the texts. | [PR 92](https://github.com/Vasar007/SteamWebApiLib/pull/92) |
 | One odd age or counter failed the whole response | The client reads `17+` as 17 and a count that is too large as zero. | [PR 97](https://github.com/Vasar007/SteamWebApiLib/pull/97) |
 | A server error with a broken body was not repeated | The client looks at the status first. A blocked UI thread no longer stops the client from finishing a call. | [PR 98](https://github.com/Vasar007/SteamWebApiLib/pull/98) |
